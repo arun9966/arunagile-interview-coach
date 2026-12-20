@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "app/api/interview/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/grade/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
